@@ -1,11 +1,12 @@
 # Fondamentaux Python — CIT Module 1
 
 Mes notebooks du module 1 de la Formation Intensive en IA (1000 TechLeaders).
+ J'ai appris à écrire des fonctions, à manipuler des listes et des dictionnaires, et à créer des classes en Python.
 
 ## Contenu
-- `chapitre1_bases.ipynb` — variables, conditions, boucles
-- `chapitre2_structures.ipynb` — fonctions, listes, dictionnaires
-- `chapitre3_poo_fichiers.ipynb` — classes, modules, CSV
+- [`chp1_calcul_frais_orange_money.ipynb`](chp1_calcul_frais_orange_money.ipynb) — variables, conditions, boucles
+- [`chp2_analyse_vente_boutique.ipynb`](chp2_analyse_vente_boutique.ipynb) — fonctions, listes, dictionnaires
+- [`chp3_registre_cooperation_agricole.ipynb`](chp3_registre_cooperation_agricole.ipynb) — classes, modules, CSV
 
 ## Environnement
-Google Colab (Python 3) — aucun prérequis local.
+Python 3.13, VS Code avec les extensions Python et Jupyter.
